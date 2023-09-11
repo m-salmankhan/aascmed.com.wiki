@@ -1,1 +1,1 @@
-Welcome to the aascmed.com wiki!
+This wiki contains instructions on adding content to the site via the StaticCMS back-end.
